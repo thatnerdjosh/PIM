@@ -1,0 +1,11 @@
+
+#+PROPERTY: header-args :tangle yes
+#+BEGIN_SRC php :tangle index.php
+<?php
+
+class Inventory {
+    public string Entity;
+
+    private array _items;
+}
+#+END_SRC
